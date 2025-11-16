@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Global Football Hub | Inspired by FIFA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <p class="topbar__highlight">FIFA WORLD CUP 2026™ QUALIFIERS ARE LIVE</p>
+        <a class="topbar__cta" href="#tickets">Buy Tickets</a>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="container navbar__content">
+        <div class="navbar__left">
+          <div class="navbar__logo">
+            <span>Global</span>
+            <strong>Football</strong>
+          </div>
+          <ul class="navbar__menu">
+            <li><a href="#competitions">Competitions</a></li>
+            <li><a href="#matches">Matches</a></li>
+            <li><a href="#rankings">Rankings</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#community">Community</a></li>
+          </ul>
+        </div>
+        <div class="navbar__right">
+          <button class="navbar__search" aria-label="Search site">
+            <span>🔍</span>
+          </button>
+          <a class="navbar__login" href="#login">Log In</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="hero__badge">WORLD FOOTBALL HQ</div>
+          <h1 class="hero__title">Unite the world through the power of football</h1>
+          <p class="hero__subtitle">
+            Discover the latest action from the global game, from continental
+            championships to grassroots inspiration stories.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#matches">Live Matches</a>
+            <a class="btn btn--ghost" href="#news">Latest Stories</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="matches" id="matches">
+        <div class="container">
+          <header class="section-heading">
+            <div>
+              <h2>Match Centre</h2>
+              <p>Track live scores, kick-off times and tournament standings.</p>
+            </div>
+            <div class="matches__filters">
+              <button class="chip is-active">All</button>
+              <button class="chip">World Cup</button>
+              <button class="chip">Qualifiers</button>
+              <button class="chip">Club World Cup</button>
+            </div>
+          </header>
+          <div class="matches__grid" role="list">
+            <article class="match-card" role="listitem">
+              <div class="match-card__badge">LIVE 67'</div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/ar.png" alt="Argentina flag" />
+                  <span>Argentina</span>
+                </div>
+                <strong class="score">1</strong>
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/br.png" alt="Brazil flag" />
+                  <span>Brazil</span>
+                </div>
+                <strong class="score">0</strong>
+              </div>
+              <p class="match-card__meta">World Cup Qualifier · Group A</p>
+            </article>
+
+            <article class="match-card" role="listitem">
+              <div class="match-card__badge match-card__badge--scheduled">
+                22 JUN · 20:00 GMT
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/es.png" alt="Spain flag" />
+                  <span>Spain</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/it.png" alt="Italy flag" />
+                  <span>Italy</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <p class="match-card__meta">UEFA Nations League · Semi-final</p>
+            </article>
+
+            <article class="match-card" role="listitem">
+              <div class="match-card__badge match-card__badge--scheduled">
+                23 JUN · 18:30 GMT
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/jp.png" alt="Japan flag" />
+                  <span>Japan</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/kr.png" alt="Korea Republic flag" />
+                  <span>Korea Republic</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <p class="match-card__meta">AFC Asian Cup · Quarter-final</p>
+            </article>
+
+            <article class="match-card" role="listitem">
+              <div class="match-card__badge match-card__badge--scheduled">
+                24 JUN · 15:00 GMT
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/us.png" alt="USA flag" />
+                  <span>USA</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <div class="match-card__teams">
+                <div class="team">
+                  <img src="https://flagcdn.com/w40/mx.png" alt="Mexico flag" />
+                  <span>Mexico</span>
+                </div>
+                <strong class="score is-muted">-</strong>
+              </div>
+              <p class="match-card__meta">CONCACAF Gold Cup · Final</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="rankings" id="rankings">
+        <div class="container">
+          <header class="section-heading">
+            <div>
+              <h2>World Rankings</h2>
+              <p>The latest global standings for men's and women's teams.</p>
+            </div>
+            <div class="rankings__tabs" role="tablist">
+              <button class="chip is-active" role="tab" aria-selected="true">
+                Men's
+              </button>
+              <button class="chip" role="tab" aria-selected="false">
+                Women's
+              </button>
+            </div>
+          </header>
+
+          <div class="rankings__table">
+            <div class="rankings__row rankings__head">
+              <span>#</span>
+              <span>Team</span>
+              <span>Points</span>
+              <span>Movement</span>
+            </div>
+            <div class="rankings__row">
+              <span>1</span>
+              <div class="rankings__team">
+                <img src="https://flagcdn.com/w32/ar.png" alt="Argentina flag" />
+                <span>Argentina</span>
+              </div>
+              <span>1861.29</span>
+              <span class="up">▲ +2</span>
+            </div>
+            <div class="rankings__row">
+              <span>2</span>
+              <div class="rankings__team">
+                <img src="https://flagcdn.com/w32/fr.png" alt="France flag" />
+                <span>France</span>
+              </div>
+              <span>1855.11</span>
+              <span class="down">▼ -1</span>
+            </div>
+            <div class="rankings__row">
+              <span>3</span>
+              <div class="rankings__team">
+                <img src="https://flagcdn.com/w32/br.png" alt="Brazil flag" />
+                <span>Brazil</span>
+              </div>
+              <span>1840.77</span>
+              <span class="steady">• 0</span>
+            </div>
+            <div class="rankings__row">
+              <span>4</span>
+              <div class="rankings__team">
+                <img src="https://flagcdn.com/w32/be.png" alt="Belgium flag" />
+                <span>Belgium</span>
+              </div>
+              <span>1792.64</span>
+              <span class="up">▲ +1</span>
+            </div>
+            <div class="rankings__row">
+              <span>5</span>
+              <div class="rankings__team">
+                <img src="https://flagcdn.com/w32/gb-eng.png" alt="England flag" />
+                <span>England</span>
+              </div>
+              <span>1787.19</span>
+              <span class="down">▼ -1</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="news" id="news">
+        <div class="container">
+          <header class="section-heading">
+            <div>
+              <h2>Latest News</h2>
+              <p>Stories from every confederation, delivered daily.</p>
+            </div>
+            <a class="section-heading__link" href="#stories">View all</a>
+          </header>
+
+          <div class="news__grid">
+            <article class="news-card">
+              <div class="news-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80"
+                  alt="Player celebrating"
+                />
+              </div>
+              <div class="news-card__body">
+                <span class="news-card__tag">World Cup</span>
+                <h3 class="news-card__title">
+                  Host cities unveil eco-friendly stadium upgrades for 2026
+                </h3>
+                <p class="news-card__excerpt">
+                  The next edition of the World Cup will feature state-of-the-art
+                  sustainability solutions to reduce emissions and champion
+                  legacy projects.
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+                  alt="Women's football team"
+                />
+              </div>
+              <div class="news-card__body">
+                <span class="news-card__tag">Women’s Football</span>
+                <h3 class="news-card__title">
+                  Continental champions unite for global development summit
+                </h3>
+                <p class="news-card__excerpt">
+                  Leaders of the women's game announced new investment programs
+                  supporting youth pathways and elite competitions.
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=800&q=80"
+                  alt="Youth football training"
+                />
+              </div>
+              <div class="news-card__body">
+                <span class="news-card__tag">Grassroots</span>
+                <h3 class="news-card__title">
+                  Football for Schools expands to 150 new communities
+                </h3>
+                <p class="news-card__excerpt">
+                  Thousands of young players now benefit from inclusive programs
+                  focused on education, health and equality.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="competitions" id="competitions">
+        <div class="container">
+          <header class="section-heading">
+            <div>
+              <h2>Flagship Competitions</h2>
+              <p>Experience the pinnacle of the game at every level.</p>
+            </div>
+          </header>
+
+          <div class="competitions__grid">
+            <div class="competition-card competition-card--worldcup">
+              <div class="competition-card__content">
+                <h3>FIFA World Cup™</h3>
+                <p>
+                  The greatest show on earth returns with 48 teams and
+                  unforgettable stories.
+                </p>
+                <a href="#worldcup" class="competition-card__link"
+                  >Explore tournament</a
+                >
+              </div>
+            </div>
+            <div class="competition-card competition-card--womens">
+              <div class="competition-card__content">
+                <h3>FIFA Women's World Cup™</h3>
+                <p>
+                  Celebrating the champions and trailblazers uplifting the
+                  women's game worldwide.
+                </p>
+                <a href="#womens" class="competition-card__link"
+                  >Learn more</a
+                >
+              </div>
+            </div>
+            <div class="competition-card competition-card--youth">
+              <div class="competition-card__content">
+                <h3>Youth &amp; Futsal</h3>
+                <p>
+                  Emerging talents shine bright on the global stage with
+                  high-energy spectacles.
+                </p>
+                <a href="#youth" class="competition-card__link"
+                  >See events</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="community" id="community">
+        <div class="container community__content">
+          <div class="community__text">
+            <h2>Football for the world</h2>
+            <p>
+              Beyond the pitch, football empowers communities, advances
+              education and drives social change. Explore how the game inspires
+              the next generation of leaders.
+            </p>
+            <ul>
+              <li>Football for Schools initiative across six continents</li>
+              <li>Equal access programs for girls and boys</li>
+              <li>Health, wellbeing and sustainability campaigns</li>
+            </ul>
+            <a class="btn btn--primary" href="#projects">Discover projects</a>
+          </div>
+          <div class="community__media">
+            <img
+              src="https://images.unsplash.com/photo-1544913049-a1fc131f68d5?auto=format&fit=crop&w=900&q=80"
+              alt="Community football"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="partners" id="partners">
+        <div class="container">
+          <header class="section-heading">
+            <div>
+              <h2>Global Partners</h2>
+              <p>Collaborating with brands that champion the spirit of the game.</p>
+            </div>
+          </header>
+          <div class="partners__grid">
+            <div class="partner">Adidas</div>
+            <div class="partner">Coca-Cola</div>
+            <div class="partner">Visa</div>
+            <div class="partner">Qatar Airways</div>
+            <div class="partner">Hyundai</div>
+            <div class="partner">Wanda Group</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="tickets">
+      <div class="container footer__content">
+        <div>
+          <div class="navbar__logo footer__logo">
+            <span>Global</span>
+            <strong>Football</strong>
+          </div>
+          <p class="footer__tagline">
+            Official digital platform connecting the world through football.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#competitions">Competitions</a></li>
+            <li><a href="#matches">Match Centre</a></li>
+            <li><a href="#news">Newsroom</a></li>
+            <li><a href="#community">Community</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">Newsletter</a></li>
+            <li><a href="#">Media enquiries</a></li>
+          </ul>
+        </div>
+        <div class="footer__cta">
+          <h4>Tickets &amp; Hospitality</h4>
+          <p>Secure your seat for upcoming fixtures and experiences.</p>
+          <a class="btn btn--ghost" href="#">Book now</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="container footer__bottom-content">
+          <span>© 2024 Global Football Federation. All rights reserved.</span>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
