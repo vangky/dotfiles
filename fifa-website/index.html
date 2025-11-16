@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FIFA - The official website of the world governing body of football">
+    <title>FIFA - World Football Governing Body</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="index.html">
+                            <h1>FIFA</h1>
+                        </a>
+                    </div>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#tournaments" class="nav-link">Tournaments</a></li>
+                        <li><a href="#news" class="nav-link">News</a></li>
+                        <li><a href="#matches" class="nav-link">Matches</a></li>
+                        <li><a href="#teams" class="nav-link">Teams</a></li>
+                        <li><a href="#rankings" class="nav-link">Rankings</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                    </ul>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">FIFA World Cup 2026</h2>
+                        <p class="hero-subtitle">The Greatest Show on Earth Returns</p>
+                        <button class="btn btn-primary">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">Women's World Cup</h2>
+                        <p class="hero-subtitle">Celebrating Women's Football</p>
+                        <button class="btn btn-primary">Discover</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <div class="container">
+                        <h2 class="hero-title">FIFA Rankings</h2>
+                        <p class="hero-subtitle">Check Latest Team Rankings</p>
+                        <button class="btn btn-primary">View Rankings</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-navigation">
+            <button class="hero-nav-btn prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-nav-btn next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- Tournaments Section -->
+    <section class="tournaments section" id="tournaments">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">FIFA Tournaments</h2>
+                <p class="section-subtitle">Discover the world's most prestigious football competitions</p>
+            </div>
+            <div class="tournaments-grid">
+                <div class="tournament-card">
+                    <div class="tournament-image">
+                        <div class="tournament-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="tournament-content">
+                        <h3>FIFA World Cup</h3>
+                        <p>The pinnacle of international football</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="tournament-card">
+                    <div class="tournament-image">
+                        <div class="tournament-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="tournament-content">
+                        <h3>Women's World Cup</h3>
+                        <p>Women's international championship</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="tournament-card">
+                    <div class="tournament-image">
+                        <div class="tournament-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="tournament-content">
+                        <h3>FIFA U-20 World Cup</h3>
+                        <p>Showcasing future football stars</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="tournament-card">
+                    <div class="tournament-image">
+                        <div class="tournament-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="tournament-content">
+                        <h3>FIFA Club World Cup</h3>
+                        <p>Best clubs from around the world</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news section" id="news">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest News</h2>
+                <p class="section-subtitle">Stay updated with the latest football news</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card featured">
+                    <div class="news-image">
+                        <span class="news-badge">Featured</span>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-category">World Cup</span>
+                        <h3 class="news-title">FIFA World Cup 2026: Host Cities Announced</h3>
+                        <p class="news-excerpt">Discover the cities that will host the most anticipated football tournament in 2026...</p>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 15 Nov 2025</span>
+                            <span class="news-read-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <span class="news-category">Rankings</span>
+                        <h3 class="news-title">New FIFA Rankings Released</h3>
+                        <p class="news-excerpt">Check out the latest international team rankings for November 2025...</p>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 14 Nov 2025</span>
+                            <span class="news-read-time"><i class="far fa-clock"></i> 3 min read</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <span class="news-category">Women's Football</span>
+                        <h3 class="news-title">Women's Football Development Program</h3>
+                        <p class="news-excerpt">FIFA announces new initiatives to support women's football globally...</p>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 13 Nov 2025</span>
+                            <span class="news-read-time"><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <span class="news-category">Technology</span>
+                        <h3 class="news-title">VAR Technology Improvements Announced</h3>
+                        <p class="news-excerpt">FIFA unveils enhanced VAR system for better decision making...</p>
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 12 Nov 2025</span>
+                            <span class="news-read-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-outline">View All News</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matches Section -->
+    <section class="matches section" id="matches">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Matches</h2>
+                <p class="section-subtitle">Don't miss these exciting games</p>
+            </div>
+            <div class="matches-container">
+                <div class="match-card">
+                    <div class="match-header">
+                        <span class="match-competition">World Cup Qualifiers</span>
+                        <span class="match-status">Upcoming</span>
+                    </div>
+                    <div class="match-content">
+                        <div class="team">
+                            <div class="team-flag">🇧🇷</div>
+                            <h4>Brazil</h4>
+                        </div>
+                        <div class="match-info">
+                            <div class="match-time">18:00</div>
+                            <div class="match-date">20 Nov 2025</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-flag">🇦🇷</div>
+                            <h4>Argentina</h4>
+                        </div>
+                    </div>
+                    <div class="match-footer">
+                        <span class="match-venue"><i class="fas fa-map-marker-alt"></i> Maracanã Stadium</span>
+                    </div>
+                </div>
+                <div class="match-card">
+                    <div class="match-header">
+                        <span class="match-competition">World Cup Qualifiers</span>
+                        <span class="match-status">Upcoming</span>
+                    </div>
+                    <div class="match-content">
+                        <div class="team">
+                            <div class="team-flag">🇩🇪</div>
+                            <h4>Germany</h4>
+                        </div>
+                        <div class="match-info">
+                            <div class="match-time">20:45</div>
+                            <div class="match-date">21 Nov 2025</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-flag">🇫🇷</div>
+                            <h4>France</h4>
+                        </div>
+                    </div>
+                    <div class="match-footer">
+                        <span class="match-venue"><i class="fas fa-map-marker-alt"></i> Allianz Arena</span>
+                    </div>
+                </div>
+                <div class="match-card">
+                    <div class="match-header">
+                        <span class="match-competition">World Cup Qualifiers</span>
+                        <span class="match-status">Upcoming</span>
+                    </div>
+                    <div class="match-content">
+                        <div class="team">
+                            <div class="team-flag">🇪🇸</div>
+                            <h4>Spain</h4>
+                        </div>
+                        <div class="match-info">
+                            <div class="match-time">19:30</div>
+                            <div class="match-date">22 Nov 2025</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-flag">🇮🇹</div>
+                            <h4>Italy</h4>
+                        </div>
+                    </div>
+                    <div class="match-footer">
+                        <span class="match-venue"><i class="fas fa-map-marker-alt"></i> Santiago Bernabéu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rankings Section -->
+    <section class="rankings section" id="rankings">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">FIFA World Rankings</h2>
+                <p class="section-subtitle">Top 10 national teams</p>
+            </div>
+            <div class="rankings-table-wrapper">
+                <table class="rankings-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Team</th>
+                            <th>Points</th>
+                            <th>Change</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="rank-number">1</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇦🇷</span>
+                                    <span>Argentina</span>
+                                </div>
+                            </td>
+                            <td><strong>1840.93</strong></td>
+                            <td><span class="rank-change neutral">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">2</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇫🇷</span>
+                                    <span>France</span>
+                                </div>
+                            </td>
+                            <td><strong>1838.45</strong></td>
+                            <td><span class="rank-change neutral">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">3</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇧🇷</span>
+                                    <span>Brazil</span>
+                                </div>
+                            </td>
+                            <td><strong>1834.21</strong></td>
+                            <td><span class="rank-change up">↑ 1</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">4</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇬🇧</span>
+                                    <span>England</span>
+                                </div>
+                            </td>
+                            <td><strong>1812.34</strong></td>
+                            <td><span class="rank-change down">↓ 1</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">5</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇧🇪</span>
+                                    <span>Belgium</span>
+                                </div>
+                            </td>
+                            <td><strong>1795.12</strong></td>
+                            <td><span class="rank-change neutral">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">6</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇳🇱</span>
+                                    <span>Netherlands</span>
+                                </div>
+                            </td>
+                            <td><strong>1781.23</strong></td>
+                            <td><span class="rank-change up">↑ 2</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">7</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇵🇹</span>
+                                    <span>Portugal</span>
+                                </div>
+                            </td>
+                            <td><strong>1778.56</strong></td>
+                            <td><span class="rank-change neutral">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">8</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇪🇸</span>
+                                    <span>Spain</span>
+                                </div>
+                            </td>
+                            <td><strong>1765.89</strong></td>
+                            <td><span class="rank-change down">↓ 2</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">9</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇮🇹</span>
+                                    <span>Italy</span>
+                                </div>
+                            </td>
+                            <td><strong>1742.67</strong></td>
+                            <td><span class="rank-change up">↑ 1</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-number">10</span></td>
+                            <td>
+                                <div class="team-info">
+                                    <span class="team-flag">🇩🇪</span>
+                                    <span>Germany</span>
+                                </div>
+                            </td>
+                            <td><strong>1738.92</strong></td>
+                            <td><span class="rank-change down">↓ 1</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-outline">View Full Rankings</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About FIFA</h2>
+                    <p>FIFA (Fédération Internationale de Football Association) is the international governing body of association football, beach soccer, and futsal. Founded in 1904, FIFA is responsible for organizing major international tournaments, most notably the FIFA World Cup.</p>
+                    <p>With 211 member associations, FIFA works to promote football worldwide, develop the game, and ensure its integrity through fair play and anti-discrimination initiatives.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>211</h3>
+                            <p>Member Associations</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1904</h3>
+                            <p>Founded</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5B+</h3>
+                            <p>Football Fans</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FIFA</h3>
+                    <p>The international governing body of football</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tournaments</h4>
+                    <ul>
+                        <li><a href="#">FIFA World Cup</a></li>
+                        <li><a href="#">Women's World Cup</a></li>
+                        <li><a href="#">U-20 World Cup</a></li>
+                        <li><a href="#">Club World Cup</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About FIFA</h4>
+                    <ul>
+                        <li><a href="#">Who We Are</a></li>
+                        <li><a href="#">Governance</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Media</a></li>
+                        <li><a href="#">Publications</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FIFA. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
